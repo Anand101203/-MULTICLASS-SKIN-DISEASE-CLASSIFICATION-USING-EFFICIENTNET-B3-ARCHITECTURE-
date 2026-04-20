@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Python
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Env (keep .env.example)
+.env
+backend/.env
+frontend/.env
+
+# Model weights (large files)
+*.pth
+*.pt
+*.h5
+*.keras
+*.safetensors
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Build output
+frontend/dist/
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
